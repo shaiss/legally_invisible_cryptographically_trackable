@@ -160,3 +160,62 @@ The analysis bridges historical imperial strategies with contemporary technologi
 **Version Notes Created:** January 2, 2026
 **Status:** Ready for final publication or peer review (Gate 4)
 **Document Length:** ~12,500 words (expanded with counter-arguments and rich insights)
+
+---
+
+## v1.4 Appendix Expansion and Strategic Addendum Integration (January 3, 2026)
+
+### Major Content Expansion
+
+#### 1. New Appendices Added (4 appendices, ~3,000 words)
+- **Appendix D: The "Necessary Shadow"**: Psychological analysis of architects' self-perception as "Engineers of Survival" rather than villains
+- **Appendix E: The Parallel Polis**: Individual response strategies including digital dualism, radical localism, and moral audit
+- **Appendix F: The Sovereign Stack**: NEAR technology showcase with private AI, chain signatures, and user-owned agents
+- **Appendix G: The Neo-Analog Revival**: Physical resilience through education and "right to repair" culture
+
+#### 2. Strategic Addendum Integration
+- **Greenland FOB**: Added "Ellis Island of Minerals" concept to Section I (Resource Prize)
+- **Norilsk Specificity**: Enhanced Gulag 2.0 with concrete historical example and competitive framing
+- **Tokenized Futures**: New "short-selling the Earth" mechanism added to Section III (Financial Bypass)
+- **Arctic Trilemma**: Added US/China/Europe three-way competition analysis to Section VI (Geopolitical Pretext)
+- **Kill Switch Defense**: Mesh networking and NEAR micropayments added to Appendix F
+
+#### 3. Generalization Implementation
+- **Tier 1 (High Priority)**: Sam Altman → "prominent AI executive"; Trump/WLFI → "politically-connected DeFi"
+- **Tier 2 (Medium Priority)**: Bukele → "Central American leader"; Erik Prince → "Western PMC leadership"; Worldcoin → "biometric identity platforms"
+- **Methodological Footnote**: Added systemic dynamics clarification in Executive Summary
+
+#### 4. Technical Integration
+- **NEAR Tech Stack**: Prominently featured in Appendix F with chain signatures and agent-to-agent economy
+- **Mesh Networks**: Added as decentralized internet defense against kill switches
+- **Private AI**: Comprehensive treatment as the ultimate technological counter-stack
+
+### Quality Improvements
+
+#### Content Depth
+- **Solution Layer Added**: Paper now addresses both "problem statement" and "solution statement"
+- **Psychological Analysis**: Architects' worldview explored to prevent simplistic villain narratives
+- **Individual Agency**: Practical strategies for personal sovereignty in the 2030s
+
+#### Strategic Enhancement
+- **Counter-Stack Framework**: Problem stack (biometric ID + centralized AI + CBDCs) vs. solution stack (private AI + chain signatures + localism)
+- **Competitive Analysis**: Arctic race framed as three-way competition rather than bilateral conflict
+- **Future-Proofing**: Mesh networks and local LLMs as kill-switch defenses
+
+#### Presentation Refinement
+- **Table of Contents Updated**: All appendices properly listed with anchor links
+- **Word Count Expansion**: ~15,500 words (previous ~12,500)
+- **Section File Synchronization**: All modular files updated to match main document
+
+### Unique Contributions Enhanced
+
+The v1.4 expansion adds three new analytical dimensions:
+1. **Psychological Warfare**: Understanding adversaries' self-perception for more effective strategic analysis
+2. **Individual Sovereignty**: Practical tools for personal autonomy in surveillance states
+3. **Technological Counter-Stack**: NEAR ecosystem positioned as the defense architecture against the Neo-Mercantilist Rim
+
+This version transforms the paper from a theoretical framework into a comprehensive strategic analysis with both diagnostic and prescriptive elements.
+
+**Version Notes Updated:** January 3, 2026
+**Status:** Final publication-ready with appendices and solution framework (Gate 4 Complete)
+**Document Length:** ~15,500 words (expanded with appendices and strategic addendum)
