@@ -1,0 +1,5 @@
+2026-01-02 21:47:34.877 | INFO     | awslabs.aws_support_mcp_server.server:main:780 | 8390608896:44575 | {'diagnostics': True} - AWS Support MCP Server starting up. Log file: /Users/Shai.Perednik/Documents/code_workspace/legally_invisible_cryptographically_trackable/logs/mcp_support_server.log
+2026-01-02 21:47:34.877 | INFO     | awslabs.aws_support_mcp_server.server:main:782 | 8390608896:44575 | {'diagnostics': True} - Debug mode: True
+2026-01-02 21:47:34.877 | DEBUG    | awslabs.aws_support_mcp_server.server:main:786 | 8390608896:44575 | {'diagnostics': True} - Enabling detailed performance tracking and error monitoring
+2026-01-02 21:47:34.878 | DEBUG    | awslabs.aws_support_mcp_server.server:main:791 | 8390608896:44575 | {'diagnostics': True} - Starting awslabs_support_mcp_server MCP server
+2026-01-02 21:47:34.878 | INFO     | awslabs.aws_support_mcp_server.server:main:794 | 8390608896:44575 | {'diagnostics': True} - Starting AWS Support MCP Server with stdio transport

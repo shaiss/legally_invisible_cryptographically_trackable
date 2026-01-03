@@ -1,0 +1,172 @@
+---
+alwaysApply: true
+---
+
+# Cursor Rules: Neo-Mercantilist Rim White Paper Project
+
+## Core Project Rules
+
+### Rule 1: File Organization & Naming
+- **Paper drafts**: `paper_draft_v{N}.md` (increment version numbers)
+- **Section files**: `section_{name}.md` (individual sections for modular editing)
+- **Research files**: `research_{component}.md` (organized by theory components)
+- **Citation database**: `citations_and_sources.md` (single source of truth)
+
+### Rule 2: Content Structure Standards
+- **Always use H2 headers** (`##`) for main paper sections
+- **H3 headers** (`###`) for subsections within main sections
+- **H4 headers** (`####`) for sub-subsections
+- **Bold key terms** on first mention: **Neo-Mercantilist Rim**
+- **Italicize conceptual terms**: *Three-Layer Chess Game*
+
+### Rule 3: Citation Integration Protocol
+- **Inline citations**: `(Author, Year)` format for key claims
+- **Source tagging**: Use comments `#mineral-scarcity` `#pmc-deployment` etc.
+- **Credibility markers**: [PRIMARY], [SECONDARY], [TERTIARY] for source quality
+- **Cross-reference notes**: `// Corroborates: component_x, component_y`
+
+### Rule 4: Tone & Voice Consistency
+- **Thought leadership tone**: Analytical, strategic, forward-looking
+- **Avoid alarmism**: Use "strategic implications" not "dangers"
+- **Professional detachment**: "This analysis suggests..." not "I believe..."
+- **Evidence-based**: Every major claim must have citation support
+
+### Rule 5: Theory Component Tracking
+- **Tag all content** by theory layer: `[PHYSICAL]` `[FINANCIAL]` `[DIGITAL]`
+- **Layer integration markers**: `🔗 PHYSICAL-FINANCIAL` for connecting layers
+- **Component completeness**: Check each section covers all three layers
+- **Gap identification**: `TODO: Add [layer] analysis here`
+
+## Citation Management Rules
+
+### Rule 6: Source Organization System
+- **Component-based filing**: Group sources by theory elements
+- **Credibility hierarchy**: Primary > Secondary > Tertiary sources
+- **Cross-validation**: Minimum 3 sources per major claim
+- **Date verification**: Ensure all sources are 2023-2025 for currency
+
+### Rule 7: Citation Formatting Standards
+- **Inline format**: `(U.S. Department of State, 2025)` or `(Smith, 2024)`
+- **Multiple sources**: `(Johnson, 2023; Williams, 2024)`
+- **Endnote references**: Full bibliographic details in dedicated section
+- **URL validation**: Test all links before final version
+
+### Rule 8: Source Development Workflow
+- **Initial tagging**: Mark sources with component tags during research
+- **Credibility scoring**: Evaluate each source before integration
+- **Gap analysis**: Identify weak components needing more sources
+- **Balance checking**: Include counterpoint sources for analytical rigor
+
+## Writing Process Rules
+
+### Rule 9: Drafting Protocol
+- **Start with outline**: Create section skeleton before detailed writing
+- **Layer-by-layer approach**: Write one theory layer at a time
+- **Cross-layer integration**: Explicitly connect physical, financial, digital layers
+- **Word count tracking**: Target 8,000-12,000 words total
+
+### Rule 10: Review & Revision Standards
+- **Self-review checklist**: Tone, citations, layer integration, flow
+- **Peer review preparation**: Clear section markers for feedback
+- **Version control**: Save drafts with clear version notes
+- **Final polish**: Read aloud for tone consistency
+
+### Rule 11: Visual Element Integration
+- **Diagram requirements**: Include architecture diagrams for complex concepts
+- **Table standards**: Use markdown tables for component comparisons
+- **Figure numbering**: `Figure 1: Three-Layer Neo-Mercantilist Framework`
+- **Caption format**: Descriptive captions explaining visual elements
+
+## Project Management Rules
+
+### Rule 12: Session Planning Protocol
+- **Pre-session review**: Check current status against overall outline
+- **Goal setting**: Define 1-2 specific deliverables per session
+- **Time boxing**: 60-90 minute focused sessions with breaks
+- **Progress tracking**: Update project status after each session
+
+### Rule 13: Quality Assurance Checks
+- **Citation completeness**: Every major claim has supporting sources
+- **Layer balance**: All three layers (physical/financial/digital) covered
+- **Flow coherence**: Logical progression from context to implications
+- **Thought leadership standard**: Analytical depth without sensationalism
+
+### Rule 14: Backup & Recovery
+- **Regular commits**: Save work every 30 minutes during active writing
+- **Version snapshots**: Create `paper_backup_v{N}_{date}.md` weekly
+- **File redundancy**: Keep critical sections in multiple formats
+- **Recovery testing**: Verify backup integrity monthly
+
+## Theory-Specific Rules
+
+### Rule 15: Three-Layer Framework Consistency
+- **Physical Layer**: Resource extraction, mining, territorial control
+- **Financial Layer**: Crypto rails, DeFi protocols, stablecoin systems
+- **Digital Layer**: Blockchain identity, smart contracts, surveillance tech
+- **Layer transitions**: Clear "bridging" language between layers
+
+### Rule 16: Historical Analogy Standards
+- **Direct parallels**: East India Company ↔ PMCs, Mita System ↔ Penal Labor
+- **Context preservation**: Explain historical context before modern application
+- **Analogy limits**: Clearly mark where history diverges from current theory
+- **Evidence bridging**: Use historical sources to support modern predictions
+
+### Rule 17: Component Integration Markers
+- **Connection indicators**: `→` for causal relationships, `↔` for bidirectional links
+- **Dependency mapping**: Show how components reinforce each other
+- **Weak link identification**: Mark areas where theory needs more evidence
+- **Synthesis points**: Highlight where you uniquely connect disparate elements
+
+## Project Management Rules
+
+### Rule 20: Long-Term Project Tracking
+- **Master timeline**: Maintain `project_timeline.md` with milestones and deadlines
+- **Progress dashboard**: Weekly status updates in `weekly_progress.md`
+- **Blocker identification**: Document and resolve obstacles within 48 hours
+- **Scope creep control**: Evaluate new ideas against core theory framework
+
+### Rule 21: Research Session Protocol
+- **Pre-research planning**: Define specific questions and target sources
+- **Source logging**: Record all findings in component-specific research files
+- **Quality filtering**: Discard unreliable sources immediately
+- **Insight synthesis**: Connect new findings to existing theory components
+
+### Rule 22: Writing Session Structure
+- **Warm-up (10 min)**: Review previous work and current goals
+- **Focused writing (40-50 min)**: Write without distractions
+- **Review & edit (10-15 min)**: Self-review for consistency
+- **Planning (5 min)**: Set goals for next session
+
+### Rule 23: Collaboration & Feedback Integration
+- **Feedback tagging**: Use `// FEEDBACK: [source]` for external input
+- **Revision tracking**: Document major changes with rationale
+- **Source attribution**: Track who provided which insights
+- **Consensus building**: Resolve conflicting feedback systematically
+
+## Output Standards
+
+### Rule 24: Final Document Requirements
+- **Executive Summary**: 500-750 words synthesizing key insights
+- **Main Body**: 6,000-8,000 words with full analysis
+- **Appendices**: Citations, methodology, additional research
+- **Professional formatting**: Consistent headers, proper spacing, readable fonts
+
+### Rule 25: Distribution Preparation
+- **File formats**: PDF for formal distribution, Markdown for version control
+- **Metadata**: Include publication date, author, version number
+- **Accessibility**: Alt text for images, clear table headers
+- **Archival**: Maintain complete source files for future updates
+
+## Emergency Rules
+
+### Rule 26: When Stuck on Content
+- **Break it down**: Divide complex sections into smaller, manageable parts
+- **Change perspective**: Write from a different layer's viewpoint
+- **Seek patterns**: Look for historical analogies or current events
+- **Get external input**: Share outline with trusted reviewers
+
+### Rule 27: Quality Gates
+- **Gate 1 (Outline Complete)**: All sections outlined with layer integration
+- **Gate 2 (First Draft)**: Complete manuscript with all citations
+- **Gate 3 (Peer Review)**: Feedback incorporated from 2+ reviewers
+- **Gate 4 (Final Polish)**: Professional editing and formatting complete
