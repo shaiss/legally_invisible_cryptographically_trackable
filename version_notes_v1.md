@@ -1,4 +1,4 @@
-# Version Notes: Neo-Mercantilist Rim White Paper v1.0
+# Version Notes: "Legally Invisible, But Cryptographically Trackable" White Paper v1.0
 **Date:** January 2, 2026
 **Status:** Complete first draft ready for peer review (Gate 3)
 
