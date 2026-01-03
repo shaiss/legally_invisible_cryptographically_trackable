@@ -105,6 +105,8 @@ The convergence of DeFi protocols, tokenized assets, and alternative payment rai
 
 The winners of this new financial paradigm will be those who control both the physical assets and the digital rails to monetize them, creating a bifurcated global economy where strategic resources flow through private, opaque channels while consumer goods follow regulated paths.
 
+**Counter-point**: Critics might note that DeFi protocols remain subject to significant regulatory pressure, and the "obfuscation" described here may prove less durable than assumed as blockchain forensics mature and international AML enforcement strengthens.
+
 ---
 
 *Word count: 1,542*

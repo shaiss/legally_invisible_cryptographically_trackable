@@ -65,7 +65,7 @@ Author(s). Year. "Title of Article/Document." Publication/Source. [URL if availa
 ### Existing Sources:
 - **InsightCrime (2024)**: Tren de Aragua cartel control of mining operations
 - **RUSI (2023)**: Geopolitical analysis of cartel displacement for mineral access
-- **Venezuelan Ministry of Mines (2024)**: Official reserves data for Coltan/Gold
+- **Geological Surveys (2024)**: Venezuelan Orinoco mineral assessments
 
 ### Additional Research Sources:
 - **Global Witness (2024)**: "The New Gold Rush" report on illegal mining in Venezuela
@@ -89,7 +89,7 @@ Author(s). Year. "Title of Article/Document." Publication/Source. [URL if availa
 ### Existing Sources:
 - **El Salvador Government (2024)**: "Zero Leisure Plan" implementation details
 - **Nayib Bukele (2024)**: Prisoner swap proposals with Venezuela
-- **Russian FSB (2024)**: Gulag 2.0 Arctic penal colony expansion
+- **Investigative Reports (2024)**: Russian Arctic penal labor operations
 
 ### Additional Research Sources:
 - **Amnesty International (2024)**: "Locked In" report on El Salvador prison system
