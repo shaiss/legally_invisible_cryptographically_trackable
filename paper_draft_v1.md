@@ -1,4 +1,4 @@
-# Legally Invisible, But Cryptographically Trackable: The Neo-Mercantilist Rim and the Return of Penal Imperialism
+# Legally Invisible, But Cryptographically Trackable: The Neo-Mercantilist Rim and Modern Penal Imperialism
 
 **Strategic White Paper**
 *Date: January 2026*
