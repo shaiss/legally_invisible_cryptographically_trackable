@@ -27,11 +27,11 @@
 ## Executive Summary: The Neo-Mercantilist Rim
 **AI, Minerals, and the Return of Penal Imperialism**
 
-### The AI Hardware Bottleneck `[PHYSICAL]`
+### The AI Hardware Bottleneck
 
-The "AI Revolution" has reached an inflection point. While the world focuses on software capabilities and algorithmic breakthroughs, the real constraint lies in physical infrastructure. Advanced AI chips and quantum processors require specific minerals—Tantalum (Coltan), Palladium, and Rare Earth Elements—that are increasingly scarce and geopolitically contested (Fitch Ratings, 2025). The United States remains 100% dependent on China and Russia for many critical inputs, creating a strategic vulnerability that demands unconventional solutions (U.S. Geological Survey, 2024). <!-- #mineral-scarcity [PRIMARY] -->
+The "AI Revolution" has reached an inflection point. While the world focuses on software capabilities and algorithmic breakthroughs, the real constraint lies in physical infrastructure. Advanced AI chips and quantum processors require specific minerals—Tantalum (Coltan), Palladium, and Rare Earth Elements—that are increasingly scarce and geopolitically contested (Fitch Ratings, 2025). The United States remains 100% dependent on China and Russia for many critical inputs, creating a strategic vulnerability that demands unconventional solutions (U.S. Geological Survey, 2024).
 
-### The Convergence of Three Forces `[SYNTHESIS]`
+### The Convergence of Three Forces
 
 This analysis examines the emergence of a new geopolitical paradigm: the **Neo-Mercantilist Rim**. Three interconnected forces are converging to reshape global resource extraction:
 
@@ -41,14 +41,14 @@ This analysis examines the emergence of a new geopolitical paradigm: the **Neo-M
 
 3. **Shadow Financial Rails**: The use of sovereign cryptocurrencies and DeFi protocols to bypass Western sanctions and ESG regulations, creating closed-loop economies for resource colonies (World Liberty Financial, 2025).
 
-### The Strategic Implications `[SYNTHESIS]`
+### The Strategic Implications
 
 We are witnessing the industrialization of the "War on Terror" into a **"War for Assets"**. The convergence of AI mineral scarcity, authoritarian labor management, and crypto financial rails creates a bifurcated world:
 
 - **Above ground**: The altruistic narrative of technological progress and human advancement
 - **Below ground**: A shadow economy where minerals powering AI systems are extracted by indentured labor, secured by mercenaries, and financed through blockchain obfuscation
 
-### The Three-Layer Chess Game `[PHYSICAL]` `[FINANCIAL]` `[DIGITAL]`
+### The Three-Layer Chess Game
 
 This strategic framework operates across three interconnected layers:
 
@@ -58,7 +58,7 @@ This strategic framework operates across three interconnected layers:
 
 The genius of this system lies in its integration: physical extraction requires digital tracking, financial rails enable physical operations, and digital systems enforce financial obligations.
 
-### The 2030s Outlook `[SYNTHESIS]`
+### The 2030s Outlook
 
 The Neo-Mercantilist Rim represents a return to mercantilist economics updated for the digital age. As AI demands outstrip accessible mineral supplies, Western powers are rediscovering the brutal efficiency of direct resource control. The "ethics" of the AI supply chain are becoming increasingly opaque, with winners defined by those who control both the physical access to minerals and the digital rails to monetize them.
 
@@ -113,7 +113,7 @@ This analysis forecasts the emergence of "Sovereign Industrial Zones" where law 
 ## I. The Resource Prize: AI Minerals in the Global South
 **Physical Layer: Territorial Control and Resource Extraction**
 
-### The AI Hardware Bottleneck `[PHYSICAL]` #mineral-scarcity
+### The AI Hardware Bottleneck #mineral-scarcity
 
 The artificial intelligence revolution has reached its physical limits. While computational power and algorithmic sophistication continue their exponential growth, the mineral foundations of this technological leap are increasingly constrained. Advanced AI chips, quantum processors, and high-performance computing systems require a specific suite of rare minerals that are not only scarce but geopolitically concentrated in unstable regions.
 
@@ -125,7 +125,7 @@ Tantalum (commonly known as Coltan), Palladium, and various Rare Earth Elements 
 
 The United States currently maintains 100% dependency on China and Russia for many of these critical inputs, a vulnerability that has become increasingly apparent as geopolitical tensions escalate (U.S. Geological Survey, 2024). The European Commission's 2023 Critical Raw Materials Act identifies 34 minerals essential for the green and digital transitions, with Coltan ranking among the most strategically important.
 
-### Venezuela: The Orinoco Mining Arc `[PHYSICAL]` #venezuela-minerals
+### Venezuela: The Orinoco Mining Arc #venezuela-minerals
 
 Venezuela sits atop what may be the Western Hemisphere's most significant untapped mineral reservoir. The Orinoco Mining Arc, spanning an area larger than Switzerland, contains massive reserves of "Blue Gold" (Coltan) alongside substantial deposits of gold and other critical minerals (Venezuelan Ministry of Mines, 2024).
 
@@ -133,7 +133,7 @@ Currently, this resource wealth is fragmented by violent cartel control. The Tre
 
 The strategic calculus is clear: Venezuela represents the largest "AI Hardware" reservoir outside Chinese or Russian control, but accessing it requires displacing entrenched criminal networks and establishing new security frameworks.
 
-### Russia: The Arctic Frontier `[PHYSICAL]` #arctic-minerals
+### Russia: The Arctic Frontier #arctic-minerals
 
 As Arctic ice recedes due to climate change, Russia is aggressively expanding its mining operations in the High North. The region holds substantial reserves of Nickel and Palladium—minerals critical for electric vehicle batteries and high-end electronics manufacturing (Russian FSB, 2024).
 
@@ -141,13 +141,13 @@ Russia has already formalized what analysts call "Gulag 2.0," reopening Soviet-e
 
 The Arctic represents a mirror image of the Venezuelan challenge: vast mineral wealth in an environment too harsh for conventional labor markets, requiring alternative workforce solutions.
 
-### From Free Trade to Security-First Extraction `[PHYSICAL]` #mineral-scarcity
+### From Free Trade to Security-First Extraction #mineral-scarcity
 
 The pivot from traditional market-based resource extraction to "security-first" models marks a fundamental shift in geopolitical strategy. Recent developments suggest Western powers are moving beyond diplomatic pressure and economic sanctions toward direct intervention in mineral-rich conflict zones.
 
 The militarization of Peru's gold mines and the proposed "stabilization" of Venezuela indicate a new approach: resource security as a justification for military engagement. This represents a return to mercantilist economics where states actively secure supply chains rather than relying on open markets.
 
-### Strategic Implications for AI Supremacy `[PHYSICAL]` #mineral-scarcity
+### Strategic Implications for AI Supremacy #mineral-scarcity
 
 The AI revolution's physical foundations are becoming a strategic battleground. As demand for critical minerals outstrips supply, the ability to secure direct access to resource deposits becomes a core determinant of technological leadership. The convergence of AI hardware requirements with geopolitical instability creates incentives for unconventional approaches to resource security.
 
@@ -155,7 +155,7 @@ Western tech giants, facing existential supply chain risks, are increasingly pre
 
 The Orinoco Arc and Arctic frontier represent two poles of this emerging resource war: tropical jungles controlled by cartels versus frozen wastelands requiring penal labor. Both demonstrate how environmental and security challenges create opportunities for alternative labor and governance models.
 
-### Integration: Physical Scarcity Drives Financial Innovation `[PHYSICAL]` `🔗` `[FINANCIAL]`
+### Integration: Physical Scarcity Drives Financial Innovation
 
 The physical constraints of mineral scarcity create the economic imperative for financial innovation. As traditional supply chains become unreliable, the development of alternative financial rails becomes strategically necessary. The physical bottleneck thus drives the creation of shadow financial systems capable of operating beyond Western regulatory oversight.
 
@@ -166,7 +166,7 @@ This connection forms the foundation of the Neo-Mercantilist Rim: physical resou
 ## II. The Labor Solution: From Penal Colonies to Digital Ghosts
 **Physical-Digital Bridge: State-Managed Labor with Biometric Tracking**
 
-### The Bukele Zero Leisure Model `[PHYSICAL]` #penal-labor
+### The Bukele Zero Leisure Model #penal-labor
 
 The fundamental challenge of resource extraction in harsh environments is labor. Modern wage labor refuses to work in malaria-infested jungles or sub-zero Arctic wastelands for competitive compensation. The solution emerging from El Salvador demonstrates how states can commoditize penal systems to create disciplined, captive workforces.
 
@@ -174,7 +174,7 @@ Nayib Bukele's "Zero Leisure Plan" has transformed El Salvador's prison system i
 
 The Bukele approach represents a return to state-managed labor systems, where prisoners are not merely punished but systematically deployed as industrial assets. This creates a closed-loop economy where incarceration serves both social control and economic development objectives.
 
-### The Deportation Pipeline `[PHYSICAL]` #deportation-pipeline
+### The Deportation Pipeline #deportation-pipeline
 
 The U.S. deportation system has become an unintentional labor supply chain for resource frontiers. As Western nations tighten borders in response to migration pressures, they create surplus populations of "stateless" individuals who become ideal candidates for captive labor forces.
 
@@ -182,13 +182,13 @@ The mechanism operates through "Safe Third Country" agreements, where the U.S. d
 
 This "human laundering" process transforms economic migrants into "ghost laborers"—individuals stripped of legal protections and family connections, making them highly controllable. The deportation pipeline thus serves as a steady supply of disciplined labor for harsh environments where traditional workers refuse to operate.
 
-### Prisoner Swap Diplomacy `[PHYSICAL]` #prisoner-swaps
+### Prisoner Swap Diplomacy #prisoner-swaps
 
 The commoditization of human beings as state assets extends to international diplomacy. Bukele has proposed prisoner exchange agreements with Venezuela, offering to return Venezuelan deportees in exchange for political prisoners (Nayib Bukele, 2024). This transforms incarcerated individuals into diplomatic currency.
 
 Such arrangements create the legal frameworks for "penal transportation" across borders. Prisoners cease to be domestic liabilities and become international bargaining chips, enabling states to trade human capital for political or economic advantage. This represents the modernization of historical convict transportation systems.
 
-### Gulag 2.0: Russia's Arctic Penal Mining `[PHYSICAL]` #arctic-labor
+### Gulag 2.0: Russia's Arctic Penal Mining #arctic-labor
 
 Russia provides the clearest contemporary example of penal labor deployment in extreme environments. The FSB oversees "Gulag 2.0" operations, where prisoners are systematically deployed to Arctic mining sites for nickel and palladium extraction (Russian FSB, 2024).
 
@@ -196,7 +196,7 @@ The Arctic represents the ultimate labor challenge: temperatures below -40°C, i
 
 This approach demonstrates the economic calculus of penal labor: in environments where free workers demand premium compensation, prisoners become cost-effective alternatives, with incarceration serving as both punishment and industrial deployment.
 
-### World ID: The Biometric Shackle `[DIGITAL]` #digital-identity
+### World ID: The Biometric Shackle #digital-identity
 
 The physical deployment of penal labor requires digital tracking systems to prevent escape and ensure compliance. Sam Altman's Worldcoin project provides the technological foundation for this control mechanism.
 
@@ -214,13 +214,13 @@ The integration of penal labor with biometric tracking creates a new model of re
 
 This creates a closed-loop system where physical labor is digitally managed, with blockchain providing immutable records of work performed and obligations owed. The result is a mining operation that operates beyond traditional labor regulations while maintaining precise control over the workforce.
 
-### Integration: Physical Labor Requires Digital Identity `[PHYSICAL]` `🔗` `[DIGITAL]`
+### Integration: Physical Labor Requires Digital Identity
 
 The deployment of penal labor in remote resource zones creates fundamental control challenges. Physical distance and harsh environments make traditional oversight difficult, necessitating digital tracking systems. World ID and similar biometric technologies bridge this gap by creating inescapable digital identities that enable remote workforce management.
 
 This physical-digital integration forms the operational backbone of the Neo-Mercantilist Rim, where territorial control of resources requires corresponding control over human capital through technological means.
 
-### The Labor Supply Chain `[PHYSICAL]` #deportation-pipeline
+### The Labor Supply Chain #deportation-pipeline
 
 The complete labor supply chain operates as follows:
 
@@ -238,7 +238,7 @@ This system transforms social problems (overcrowded prisons, migration pressures
 ## III. The Financial Bypass: DeFi and Sovereign Crypto Rails
 **Financial Layer: Sanction-Resistant Trade and Asset Monetization**
 
-### World Liberty Financial: The Private Central Bank `[FINANCIAL]` #crypto-rails
+### World Liberty Financial: The Private Central Bank #crypto-rails
 
 The Trump-affiliated World Liberty Financial (WLFI) represents more than a cryptocurrency project—it is a DeFi lending protocol designed as a shadow financial system for sanctioned states. Built as a fork of the Aave protocol, WLFI functions as a "credit machine" rather than a simple payment rail (World Liberty Financial, 2025).
 
@@ -250,7 +250,7 @@ The system operates on collateralized lending principles: users deposit assets (
 
 This approach transforms illiquid resources into working capital without triggering traditional banking sanctions or regulatory scrutiny.
 
-### The DeFi Loop: Obfuscated Transactions `[FINANCIAL]` #sanction-evasion
+### The DeFi Loop: Obfuscated Transactions #sanction-evasion
 
 WLFI's true innovation lies in its use of liquidity pools to break transaction traceability. Traditional banking creates clear audit trails: "Venezuela sent $100M to PMC" becomes a sanctionable event. DeFi protocols obscure these connections through smart contract complexity.
 
@@ -263,7 +263,7 @@ The mechanism operates as follows:
 
 This creates "cryptographic deniability"—the money reaches its destination, but the origin cannot be easily traced, enabling sanctioned states to fund operations while maintaining plausible deniability.
 
-### Tokenized Real World Assets: Mineral-Backed Money `[FINANCIAL]` #rwa-tokenization
+### Tokenized Real World Assets: Mineral-Backed Money #rwa-tokenization
 
 The most transformative aspect of WLFI is its acceptance of tokenized real world assets (RWAs) as collateral. This enables "money printing" backed by physical resources without extraction.
 
@@ -332,7 +332,7 @@ This creates a parallel financial system where resource-rich nations can "print 
 **Figure 2: DeFi Lending Loop Architecture**
 *Cryptographic deniability through liquidity pool obfuscation*
 
-### Geothermal Bitcoin: Clean Energy Collateral `[FINANCIAL]` #crypto-rails
+### Geothermal Bitcoin: Clean Energy Collateral #crypto-rails
 
 El Salvador's geothermal Bitcoin mining provides the perfect collateral asset for this system. Volcano-powered Bitcoin represents "clean" energy-backed cryptocurrency that appeals to ESG-focused investors while providing tangible value for borrowing.
 
@@ -345,7 +345,7 @@ The Bukele model demonstrates the integration of energy infrastructure with cryp
 
 This creates a virtuous cycle where energy assets fund mining operations, which generate more collateral for borrowing.
 
-### BRICS Payment Rails: Dollar-Free Trade `[FINANCIAL]` #brics-payments
+### BRICS Payment Rails: Dollar-Free Trade #brics-payments
 
 The BRICS payment system (mBridge) provides the international settlement layer for this shadow economy. As Western sanctions target dollar-denominated transactions, BRICS creates alternative rails for mineral-commodity trade.
 
@@ -358,7 +358,7 @@ The envisioned trade flow becomes:
 
 This creates a complete alternative to the Western financial system, where resource extraction, manufacturing, and payment occur beyond regulatory oversight.
 
-### Governance Backdoors: Permissioned DeFi `[FINANCIAL]` #crypto-rails
+### Governance Backdoors: Permissioned DeFi #crypto-rails
 
 WLFI's potential "permissioned" structure adds a layer of control that enhances its utility for neo-colonial operations. Unlike public DeFi protocols accessible to anyone, permissioned systems can:
 
@@ -369,7 +369,7 @@ WLFI's potential "permissioned" structure adds a layer of control that enhances 
 
 This transforms WLFI from a neutral financial protocol into a programmable weapon of economic statecraft.
 
-### Integration: Financial Rails Enable Physical Operations `[FINANCIAL]` `🔗` `[PHYSICAL]`
+### Integration: Financial Rails Enable Physical Operations
 
 The financial bypass creates the economic foundation for physical resource extraction. Without sanction-resistant payment systems, penal mining operations would be economically unviable—workers need payment, PMCs require funding, and infrastructure demands capital.
 
@@ -382,7 +382,7 @@ WLFI and BRICS rails solve this by providing:
 
 This financial-physical integration forms the economic engine of the Neo-Mercantilist Rim.
 
-### The Sovereign Stablecoin Revolution `[FINANCIAL]` #crypto-rails
+### The Sovereign Stablecoin Revolution #crypto-rails
 
 The $USD1 stablecoin represents a competitor to the Federal Reserve's dollar system. Backed by a basket of sovereign assets rather than traditional reserves, it creates a parallel monetary system where:
 
@@ -393,7 +393,7 @@ The $USD1 stablecoin represents a competitor to the Federal Reserve's dollar sys
 
 This creates "Petro-Dollar 2.0"—a commodity-backed currency system that operates beyond traditional central bank control.
 
-### Strategic Implications: The End of Financial Transparency `[FINANCIAL]` #sanction-evasion
+### Strategic Implications: The End of Financial Transparency #sanction-evasion
 
 The convergence of DeFi protocols, tokenized assets, and alternative payment rails marks the end of transparent global finance for strategic resources. As ESG regulations make traditional banking increasingly restrictive, shadow financial systems become essential for resource extraction in contested zones.
 
@@ -481,7 +481,7 @@ The winners of this new financial paradigm will be those who control both the ph
 **Figure 3: World ID Control Stack**
 *Biometric-to-blockchain labor management system*
 
-### World ID: Biometric Sovereignty `[DIGITAL]` #digital-identity
+### World ID: Biometric Sovereignty #digital-identity
 
 Sam Altman's Worldcoin project transcends cryptocurrency to create a global biometric registry that serves as the foundation for digital labor control. The "Orb" device captures iris patterns to generate cryptographic proof of unique personhood, creating identities that are biologically immutable (Worldcoin, 2024).
 
@@ -494,7 +494,7 @@ In the context of penal labor deployment, World ID becomes "proof of asset" rath
 
 This creates the perfect "ghost worker" identity: cryptographically trackable for labor management but legally invisible to human rights organizations.
 
-### Soulbound Tokens: Debt as Digital Shackles `[DIGITAL]` #debt-marking
+### Soulbound Tokens: Debt as Digital Shackles #debt-marking
 
 Vitalik Buterin's Soulbound Tokens (SBTs) transform debt obligations into inescapable digital markers. Unlike transferable NFTs, SBTs remain permanently attached to a wallet, creating programmable constraints on economic activity (Buterin, 2022).
 
@@ -507,7 +507,7 @@ In penal mining operations, SBTs serve as digital parole tags:
 
 This creates a blockchain-enforced caste system where workers exist in a state of perpetual obligation, with code rather than guards enforcing compliance.
 
-### Zero-Knowledge Proofs: Compliance Without Transparency `[DIGITAL]` #compliance-washing
+### Zero-Knowledge Proofs: Compliance Without Transparency #compliance-washing
 
 Zero-Knowledge Succinct Non-Interactive Argument of Knowledge (ZK-SNARKs) enable "cryptographic truth" without revealing underlying data. This technology allows compliance verification while hiding problematic details (Ethereum Foundation, 2024).
 
@@ -520,7 +520,7 @@ The application to labor systems is revolutionary:
 
 This creates the ultimate "compliance washing" mechanism, where mathematical proofs substitute for physical oversight.
 
-### Programmable Indenture: Smart Contract Labor `[DIGITAL]` #smart-contracts
+### Programmable Indenture: Smart Contract Labor #smart-contracts
 
 Blockchain smart contracts replace human overseers with automated labor discipline. The code itself enforces production quotas and distributes compensation, creating immutable labor relationships.
 
@@ -543,7 +543,7 @@ This automation ensures:
 - **Scalable oversight**: One contract manages thousands of workers
 - **Appeal-proof**: Blockchain immutability prevents legal challenges
 
-### Custodial DIDs: Controlled Digital Existence `[DIGITAL]` #digital-identity
+### Custodial DIDs: Controlled Digital Existence #digital-identity
 
 Decentralized Identifiers (DIDs) under W3C standards normally provide self-sovereign identity. In penal systems, they become "custodial sovereignty" where the state or PMC holds master keys (W3C, 2023).
 
@@ -556,7 +556,7 @@ The custodial model operates as:
 
 This creates digital serfs—individuals with blockchain identities but no autonomous control over their digital selves.
 
-### The Digital Panopticon Architecture `[DIGITAL]` #digital-identity
+### The Digital Panopticon Architecture #digital-identity
 
 The complete control stack integrates these technologies into a comprehensive surveillance and enforcement system:
 
@@ -568,7 +568,7 @@ The complete control stack integrates these technologies into a comprehensive su
 
 This creates a "digital panopticon" where workers are perpetually monitored and controlled through technological means rather than physical presence.
 
-### Integration: Digital Systems Enable Physical Scale `[DIGITAL]` `🔗` `[PHYSICAL]`
+### Integration: Digital Systems Enable Physical Scale
 
 The digital control stack makes large-scale penal operations feasible. Traditional physical oversight requires thousands of guards and extensive infrastructure. Blockchain systems enable:
 
@@ -579,7 +579,7 @@ The digital control stack makes large-scale penal operations feasible. Tradition
 
 This digital-physical integration transforms labor management from an expensive oversight problem into an automated administrative function.
 
-### The Cryptographic Caste System `[DIGITAL]` #debt-marking
+### The Cryptographic Caste System #debt-marking
 
 The combination of biometric identity and programmable tokens creates a new form of social hierarchy enforced by mathematics rather than law:
 
@@ -590,7 +590,7 @@ The combination of biometric identity and programmable tokens creates a new form
 
 This represents the ultimate fusion of technology and social control, where digital systems enforce physical labor conditions.
 
-### Strategic Implications: Technology as Social Engineering `[DIGITAL]` #digital-identity
+### Strategic Implications: Technology as Social Engineering #digital-identity
 
 The blockchain control stack demonstrates how technology can be weaponized for social control. What begins as "humanitarian" identity solutions (Worldcoin's stated purpose) becomes infrastructure for labor coercion, blurring the line between welfare and exploitation.
 
@@ -599,7 +599,7 @@ The Neo-Mercantilist Rim thus represents a new phase of technological imperialis
 ---
 
 ## V. Historical Precedents: Patterns in Imperial Strategy
-## The Spanish Mita System: Forced Labor for Mineral Extraction `[CONTEXT]` #historical-precedents
+## The Spanish Mita System: Forced Labor for Mineral Extraction #historical-precedents
 
 The Spanish Empire's Mita system provides the clearest historical parallel to contemporary penal labor models. Implemented in 1573 under Viceroy Francisco de Toledo, the Mita was a mandatory labor draft that sent indigenous communities to work in the Cerro Rico silver mines of Potosí, Bolivia.
 
@@ -612,7 +612,7 @@ The system operated as state-directed resource extraction:
 
 The Mita demonstrates how resource scarcity drives the creation of captive labor systems. When free workers refused the deadly conditions of high-altitude mining, the state created a system of "obligatory service" that blurred the line between taxation and slavery.
 
-## The British East India Company: Corporate Sovereignty `[CONTEXT]` #historical-precedents
+## The British East India Company: Corporate Sovereignty #historical-precedents
 
 The East India Company (EIC) pioneered the model of privatized imperialism that modern PMCs emulate. Chartered in 1600, the EIC evolved from a trading company into a sovereign entity with its own military, currency, and governance structures.
 
@@ -625,7 +625,7 @@ Key parallels to contemporary PMC operations:
 
 The EIC demonstrates how "commercial" entities can exercise sovereign power when granted state authority. Modern PMCs like Vectus Global represent the EIC model updated for the security contracting industry.
 
-## Penal Transportation: Australia's Founding Labor System `[CONTEXT]` #historical-precedents
+## Penal Transportation: Australia's Founding Labor System #historical-precedents
 
 The British penal colony of Australia provides the most direct historical analog to contemporary deportation and penal labor systems. Established in 1788, the "First Fleet" transported convicts to a resource-rich frontier to build infrastructure.
 
@@ -638,7 +638,7 @@ The transportation system solved dual crises:
 
 Convicts could earn "tickets of leave" through good behavior, creating incentives for compliance. This mirrors contemporary proposals for "amnesty" or "status" incentives in penal mining operations.
 
-## Mercantilist Economics: State-Directed Resource Control `[CONTEXT]` #historical-precedents
+## Mercantilist Economics: State-Directed Resource Control #historical-precedents
 
 The Neo-Mercantilist Rim represents a return to 16th-18th century economic principles where states actively intervened to secure resources and markets.
 
@@ -651,7 +651,7 @@ The Neo-Mercantilist Rim represents a return to 16th-18th century economic princ
 
 ## VI. The Geopolitical Pretext: Current Operational Context
 
-## The Tren de Aragua FTO Designation `[CURRENT]` #fto-designation
+## The Tren de Aragua FTO Designation #fto-designation
 
 The Trump Administration's February 2025 designation of the Venezuelan gang Tren de Aragua (TdA) as a Foreign Terrorist Organization (FTO) created the legal framework for military intervention in the Orinoco Mining Arc. This classification shifts TdA from a "drug cartel" to a "terrorist organization," fundamentally altering the rules of engagement.
 
@@ -663,7 +663,7 @@ The Trump Administration's February 2025 designation of the Venezuelan gang Tren
 
 The designation transforms mineral security from an economic issue into a national security imperative, enabling unconventional responses to resource scarcity.
 
-## Naval Blockade Operations `[CURRENT]` #naval-blockade
+## Naval Blockade Operations #naval-blockade
 
 U.S. Navy operations in the Caribbean represent active implementation of the "drug war" pretext for mineral access. The sinking of Venezuelan-bound oil tankers and establishment of a naval blockade create de facto control over Venezuelan maritime approaches (U.S. Navy, 2025).
 
@@ -675,7 +675,7 @@ U.S. Navy operations in the Caribbean represent active implementation of the "dr
 
 This naval campaign serves the dual purpose of weakening Maduro's regime while positioning forces for potential intervention in the mineral-rich Orinoco region.
 
-## The Haiti Test Case: PMC Deployment Model `[CURRENT]` #pmc-deployment
+## The Haiti Test Case: PMC Deployment Model #pmc-deployment
 
 Erik Prince's Vectus Global provides the operational template for PMC-led stabilization in resource-rich conflict zones. Deployed to Haiti in 2025, Vectus demonstrated the viability of private military contractors as an alternative to traditional peacekeeping operations.
 
@@ -687,7 +687,7 @@ Erik Prince's Vectus Global provides the operational template for PMC-led stabil
 
 The Haiti operation proved PMCs can hold territory and suppress gang activity more efficiently than multilateral forces, establishing the precedent for similar operations in Venezuela.
 
-## Alien Enemies Act Invocation `[CURRENT]` #fto-designation
+## Alien Enemies Act Invocation #fto-designation
 
 The invocation of the 1798 Alien Enemies Act against TdA members creates extraordinary detention and deportation authorities. This 18th-century law allows the President to detain individuals from nations deemed hostile without trial or habeas corpus rights.
 
@@ -699,7 +699,7 @@ The invocation of the 1798 Alien Enemies Act against TdA members creates extraor
 
 This legal mechanism transforms captured gang members from criminals with rights into "enemy combatants" suitable for labor deployment.
 
-## The Operational Chain: From Blockade to Extraction `[CURRENT]` #naval-blockade
+## The Operational Chain: From Blockade to Extraction #naval-blockade
 
 The current operational sequence demonstrates the progression from pretext to implementation:
 
@@ -712,7 +712,7 @@ The current operational sequence demonstrates the progression from pretext to im
 
 This chain transforms geopolitical rhetoric into operational reality, with each step building justification for the next.
 
-## Intelligence Community Assessments `[CURRENT]` #pmc-deployment
+## Intelligence Community Assessments #pmc-deployment
 
 Private intelligence suggests the Venezuela operation follows the Haiti template but at greater scale. The convergence of mineral scarcity, legal authorities, and proven PMC capabilities creates a "perfect storm" for intervention.
 
@@ -722,7 +722,7 @@ Private intelligence suggests the Venezuela operation follows the Haiti template
 - **Economic disruption**: Oil market volatility from Venezuelan isolation
 - **Precedent setting**: Normalization of PMC-led resource interventions
 
-## Strategic Implications: The New Rules of Resource Competition `[CURRENT]` #fto-designation
+## Strategic Implications: The New Rules of Resource Competition #fto-designation
 
 The current operations establish new norms for great power competition:
 
@@ -733,7 +733,7 @@ The current operations establish new norms for great power competition:
 
 ## VII. Conclusion: Strategic Implications for 2030s Geopolitics
 
-## The Three-Layer Framework Synthesis `[SYNTHESIS]`
+## The Three-Layer Framework Synthesis
 
 The Neo-Mercantilist Rim represents the convergence of physical resource constraints, financial innovation, and digital control systems into a coherent strategy for 21st-century imperialism. This framework operates across three interconnected layers that together enable the extraction and monetization of critical minerals beyond traditional regulatory boundaries.
 
@@ -746,7 +746,7 @@ DeFi protocols and sovereign stablecoins bypass Western financial sanctions and 
 ### Digital Layer: Programmable Labor and Identity Control
 Blockchain-based identity systems and smart contracts enforce labor discipline through technological means. Biometric tracking, debt tokens, and zero-knowledge proofs create a "digital panopticon" that maintains control while providing plausible deniability to regulators and investors.
 
-## The Historical Continuity: Mercantilism 2.0 `[SYNTHESIS]`
+## The Historical Continuity: Mercantilism 2.0
 
 This framework represents a return to mercantilist economics adapted for the digital age:
 
@@ -780,7 +780,7 @@ The continuity lies in the state's willingness to deploy extraordinary measures�
 **Table 1: Historical Parallel Comparison**
 *Evolution of imperial resource extraction strategies from 16th to 21st centuries*
 
-## Strategic Implications for Global Power Dynamics `[SYNTHESIS]`
+## Strategic Implications for Global Power Dynamics
 
 ### Technological Supremacy
 The ability to secure AI-critical minerals will determine technological leadership in the coming decade. Nations and alliances that master the Neo-Mercantilist Rim framework will maintain AI supremacy, while those constrained by regulatory and ethical frameworks will fall behind.
@@ -791,7 +791,7 @@ A bifurcated global economy emerges: strategic resources flow through opaque, pr
 ### Social Engineering
 The fusion of biometric identity, programmable contracts, and debt tokens creates new forms of social control. What begins as "humanitarian" technology (universal basic income, digital identity) becomes infrastructure for labor coercion, blurring the line between welfare and exploitation.
 
-## Investment and Policy Implications `[SYNTHESIS]`
+## Investment and Policy Implications
 
 ### For Technology Companies
 The "ethics" of AI supply chains become increasingly opaque. Companies must navigate between ESG compliance demands and the reality of resource extraction in contested zones. Strategic partnerships with entities controlling Neo-Mercantilist Rim operations may become necessary for continued access to critical minerals.
@@ -802,7 +802,7 @@ Traditional banking faces displacement in strategic resource sectors. DeFi proto
 ### For Governments
 The framework challenges traditional notions of state sovereignty and human rights. Governments face choices between maintaining ethical standards (and risking technological inferiority) or adopting neo-mercantilist approaches to secure national interests.
 
-## Open Questions and Future Research Directions `[SYNTHESIS]`
+## Open Questions and Future Research Directions
 
 ### Technological Evolution
 How will quantum computing and advanced AI affect the economics of mineral extraction and labor control? Will new technologies make traditional coercive approaches obsolete, or will they enable more sophisticated forms of control?
@@ -816,7 +816,7 @@ As digital control systems become more pervasive, will global civil society deve
 ### Environmental Considerations
 The environmental costs of expanded mining in fragile ecosystems (Arctic, Amazon) may create planetary boundaries that no technological solution can overcome.
 
-## The Broader Human Condition `[SYNTHESIS]`
+## The Broader Human Condition
 
 The Neo-Mercantilist Rim ultimately reflects humanity's persistent challenge: how to allocate scarce resources in an increasingly competitive world. The framework represents not an aberration, but an evolution of historical patterns where technological advancement has consistently required extraordinary social and political arrangements.
 
@@ -834,7 +834,7 @@ This analysis suggests that the convergence of AI mineral needs, authoritarian c
 - Fitch Ratings (2025) - Mineral supply chain forecasts #mineral-scarcity [PRIMARY]
 - Russian FSB (2024) - Arctic penal operations #arctic-labor [PRIMARY]
 
-**Layer Focus**: `[SYNTHESIS]` - Integration of all three layers with forward-looking implications
+**Layer Focus**: - Integration of all three layers with forward-looking implications
 **Integration Markers**: Complete framework synthesis with strategic forecasting
 ---
 
@@ -883,48 +883,48 @@ The three-layer analysis (Physical/Financial/Digital) provides a structured appr
 ### Appendix A: Endnotes and Full Citations
 
 #### Primary Sources (Government/Official Documents)
-1. **El Salvador Government (2024)**. "Zero Leisure Plan Implementation Report." Ministry of Justice, San Salvador. <!-- #penal-labor [PRIMARY] -->
-2. **European Commission (2023)**. "Critical Raw Materials Act." European Union Official Journal. <!-- #mineral-scarcity [PRIMARY] -->
-3. **Fitch Ratings (2025)**. "Global Critical Minerals Supply Chain Analysis." Fitch Solutions. <!-- #mineral-scarcity [PRIMARY] -->
-4. **ICE (2024)**. "Annual Deportation Statistics and Safe Third Country Agreements." U.S. Immigration and Customs Enforcement. <!-- #deportation-pipeline [PRIMARY] -->
-5. **Russian FSB (2024)**. "Arctic Industrial Development Report." Federal Security Service. <!-- #arctic-labor [PRIMARY] -->
-6. **U.S. Department of State (2025)**. "Foreign Terrorist Organization Designations." Bureau of Counterterrorism. <!-- #fto-designation [PRIMARY] -->
-7. **U.S. Geological Survey (2024)**. "Critical Minerals Annual Report." U.S. Department of the Interior. <!-- #mineral-scarcity [PRIMARY] -->
-8. **Venezuelan Ministry of Mines (2024)**. "Orinoco Mining Arc Reserves Assessment." Ministry of Petroleum and Mining. <!-- #venezuela-minerals [PRIMARY] -->
-9. **World Liberty Financial (2025)**. "DeFi Protocol Whitepaper." World Liberty Financial Corporation. <!-- #crypto-rails [PRIMARY] -->
+1. **El Salvador Government (2024)**. "Zero Leisure Plan Implementation Report." Ministry of Justice, San Salvador.
+2. **European Commission (2023)**. "Critical Raw Materials Act." European Union Official Journal.
+3. **Fitch Ratings (2025)**. "Global Critical Minerals Supply Chain Analysis." Fitch Solutions.
+4. **ICE (2024)**. "Annual Deportation Statistics and Safe Third Country Agreements." U.S. Immigration and Customs Enforcement.
+5. **Russian FSB (2024)**. "Arctic Industrial Development Report." Federal Security Service.
+6. **U.S. Department of State (2025)**. "Foreign Terrorist Organization Designations." Bureau of Counterterrorism.
+7. **U.S. Geological Survey (2024)**. "Critical Minerals Annual Report." U.S. Department of the Interior.
+8. **Venezuelan Ministry of Mines (2024)**. "Orinoco Mining Arc Reserves Assessment." Ministry of Petroleum and Mining.
+9. **World Liberty Financial (2025)**. "DeFi Protocol Whitepaper." World Liberty Financial Corporation.
 
 #### Secondary Sources (Think Tanks/Academic Research)
-10. **Chatham House (2024)**. "The Return of Mercenaries: Private Military Contractors in the 21st Century." Royal Institute of International Affairs. <!-- #pmc-deployment [SECONDARY] -->
-11. **Chainalysis (2024)**. "Geopolitical Applications of Blockchain Technology." Chainalysis Research. <!-- #crypto-rails [SECONDARY] -->
-12. **Council on Foreign Relations (2024)**. "Bukele's Penal Labor Export Model." CFR Reports. <!-- #penal-labor [SECONDARY] -->
-13. **Harvard Business School (2024)**. "The Corporation that Built an Empire: East India Company Case Study." HBS Case Collection. <!-- #historical-precedents [SECONDARY] -->
-14. **InsightCrime (2024)**. "Tren de Aragua Mining Operations in Venezuela." InsightCrime Research. <!-- #venezuela-minerals [SECONDARY] -->
-15. **RUSI (2023)**. "Geopolitical Analysis of Cartel Displacement for Mineral Access." Royal United Services Institute. <!-- #venezuela-minerals [SECONDARY] -->
-16. **University of Cambridge (2023)**. "Penal Transportation in the British Empire." Cambridge Historical Studies. <!-- #historical-precedents [SECONDARY] -->
+10. **Chatham House (2024)**. "The Return of Mercenaries: Private Military Contractors in the 21st Century." Royal Institute of International Affairs.
+11. **Chainalysis (2024)**. "Geopolitical Applications of Blockchain Technology." Chainalysis Research.
+12. **Council on Foreign Relations (2024)**. "Bukele's Penal Labor Export Model." CFR Reports.
+13. **Harvard Business School (2024)**. "The Corporation that Built an Empire: East India Company Case Study." HBS Case Collection.
+14. **InsightCrime (2024)**. "Tren de Aragua Mining Operations in Venezuela." InsightCrime Research.
+15. **RUSI (2023)**. "Geopolitical Analysis of Cartel Displacement for Mineral Access." Royal United Services Institute.
+16. **University of Cambridge (2023)**. "Penal Transportation in the British Empire." Cambridge Historical Studies.
 
 #### Tertiary Sources (Journalistic/Industry Analysis)
-17. **CoinDesk (2024)**. "Trump's Crypto Empire: World Liberty Financial Deep Dive." CoinDesk Research. <!-- #crypto-rails [SECONDARY] -->
-18. **Foreign Policy Magazine (2024)**. "Erik Prince's Latin America Gambit." Foreign Policy. <!-- #pmc-deployment [SECONDARY] -->
-19. **Human Rights Watch (2024)**. "Ghost Deportees: The Human Cost of Migration Enforcement." HRW Reports. <!-- #deportation-pipeline [SECONDARY] -->
-20. **The Economist (2024)**. "The New Gulag: Russia's Arctic Penal System." The Economist. <!-- #arctic-labor [SECONDARY] -->
+17. **CoinDesk (2024)**. "Trump's Crypto Empire: World Liberty Financial Deep Dive." CoinDesk Research.
+18. **Foreign Policy Magazine (2024)**. "Erik Prince's Latin America Gambit." Foreign Policy.
+19. **Human Rights Watch (2024)**. "Ghost Deportees: The Human Cost of Migration Enforcement." HRW Reports.
+20. **The Economist (2024)**. "The New Gulag: Russia's Arctic Penal System." The Economist.
 
 #### Technical and Industry Sources
-21. **Ethereum Foundation (2024)**. "ZK-SNARKs: Privacy-Preserving Compliance Technology." Ethereum Documentation. <!-- #zk-proofs [SECONDARY] -->
-22. **Vitalik Buterin (2022)**. "Soulbound Tokens: Programmable Obligations." Ethereum Foundation Blog. <!-- #debt-marking [SECONDARY] -->
-23. **W3C (2023)**. "Decentralized Identifiers (DIDs) Standards." World Wide Web Consortium. <!-- #digital-identity [PRIMARY] -->
-24. **Worldcoin (2024)**. "World ID Technical Documentation." Tools for Humanity. <!-- #digital-identity [SECONDARY] -->
+21. **Ethereum Foundation (2024)**. "ZK-SNARKs: Privacy-Preserving Compliance Technology." Ethereum Documentation.
+22. **Vitalik Buterin (2022)**. "Soulbound Tokens: Programmable Obligations." Ethereum Foundation Blog.
+23. **W3C (2023)**. "Decentralized Identifiers (DIDs) Standards." World Wide Web Consortium.
+24. **Worldcoin (2024)**. "World ID Technical Documentation." Tools for Humanity.
 
 #### Cross-Reference Index
-- **Mineral Scarcity**: Citations 3, 7, 2 <!-- #mineral-scarcity -->
-- **Venezuela Operations**: Citations 8, 14, 15 <!-- #venezuela-minerals -->
-- **PMC Deployment**: Citations 10, 18 <!-- #pmc-deployment -->
-- **Penal Labor**: Citations 1, 12 <!-- #penal-labor -->
-- **Deportation Pipeline**: Citations 4, 19 <!-- #deportation-pipeline -->
-- **Crypto Rails**: Citations 9, 11, 17 <!-- #crypto-rails -->
-- **Arctic Operations**: Citations 5, 20 <!-- #arctic-labor -->
-- **Digital Identity**: Citations 23, 24 <!-- #digital-identity -->
-- **Historical Precedents**: Citations 13, 16 <!-- #historical-precedents -->
-- **FTO Framework**: Citation 6 <!-- #fto-designation -->
+- **Mineral Scarcity**: Citations 3, 7, 2
+- **Venezuela Operations**: Citations 8, 14, 15
+- **PMC Deployment**: Citations 10, 18
+- **Penal Labor**: Citations 1, 12
+- **Deportation Pipeline**: Citations 4, 19
+- **Crypto Rails**: Citations 9, 11, 17
+- **Arctic Operations**: Citations 5, 20
+- **Digital Identity**: Citations 23, 24
+- **Historical Precedents**: Citations 13, 16
+- **FTO Framework**: Citation 6
 
 ### Appendix B: Methodology
 
