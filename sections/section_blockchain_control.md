@@ -1,9 +1,11 @@
 # IV. The Blockchain Control Stack: Digital Panopticon
 **Digital Layer: Identity, Enforcement, and Programmable Labor**
 
-## World ID: Biometric Sovereignty Sam Altman's Worldcoin project transcends cryptocurrency to create a global biometric registry that serves as the foundation for digital labor control. The "Orb" device captures iris patterns to generate cryptographic proof of unique personhood, creating identities that are biologically immutable (Worldcoin, 2024).
+## Biometric Identity Platforms: Digital Sovereignty
 
-In the context of penal labor deployment, World ID becomes "proof of asset" rather than "proof of personhood":
+A prominent AI executive's biometric identity project transcends cryptocurrency to create a global biometric registry that serves as the foundation for digital labor control. The iris-scanning "Orb" devices capture iris patterns to generate cryptographic proof of unique personhood, creating identities that are biologically immutable.
+
+In the context of penal labor deployment, biometric identity becomes "proof of asset" rather than "proof of personhood":
 
 - **Biometric capture**: Workers stare into the Orb upon arrival at mining sites
 - **Cryptographic identity**: Generates unique "IrisCode" resistant to forgery
@@ -14,9 +16,9 @@ This creates the perfect "ghost worker" identity: cryptographically trackable fo
 
 ### The UBI Trap: Company Scrip 2.0
 
-**PROJECTED**: Worldcoin's marketing emphasizes Universal Basic Income (UBI) as humanitarian technology. In the penal mining context, this becomes a mechanism of control rather than liberation.
+**PROJECTED**: Biometric identity platforms' marketing emphasizes Universal Basic Income (UBI) as humanitarian technology. In the penal mining context, this becomes a mechanism of control rather than liberation.
 
-- **Camp Economy**: Workers receive WLD tokens instead of currency they could use to escape
+- **Camp Economy**: Workers receive platform tokens instead of currency they could use to escape
 - **Closed Loop**: Tokens redeemable only at "company stores" within the zone
 - **Humanitarian Cover**: "We are providing digital identity and UBI to displaced people"
 - **Historical Parallel**: 19th-century mining towns paid workers in scrip redeemable only at company stores, creating debt dependency and preventing escape
@@ -81,7 +83,7 @@ This creates digital serfs—individuals with blockchain identities but no auton
 
 ## The Digital Panopticon Architecture The complete control stack integrates these technologies into a comprehensive surveillance and enforcement system:
 
-1. **Identity Layer**: World ID provides biometric uniqueness
+1. **Identity Layer**: Biometric identity systems provide uniqueness
 2. **Obligation Layer**: SBTs mark debts and restrictions
 3. **Privacy Layer**: ZKPs hide conditions while proving compliance
 4. **Enforcement Layer**: Smart contracts automate discipline
@@ -109,7 +111,9 @@ This digital-physical integration transforms labor management from an expensive 
 
 This represents the ultimate fusion of technology and social control, where digital systems enforce physical labor conditions.
 
-## Strategic Implications: Technology as Social Engineering The blockchain control stack demonstrates how technology can be weaponized for social control. What begins as "humanitarian" identity solutions (Worldcoin's stated purpose) becomes infrastructure for labor coercion. The same systems promising "self-sovereign identity" can be deployed to create digital serfdom.
+## Strategic Implications: Technology as Social Engineering
+
+The blockchain control stack demonstrates how technology can be weaponized for social control. What begins as "humanitarian" identity solutions becomes infrastructure for labor coercion. The same systems promising "self-sovereign identity" can be deployed to create digital serfdom.
 
 The Neo-Mercantilist Rim thus represents a new phase of technological imperialism, where control is exercised not through physical force but through programmable economic and social constraints encoded in immutable ledgers.
 
@@ -118,7 +122,7 @@ The Neo-Mercantilist Rim thus represents a new phase of technological imperialis
 *Word count: 1,298*
 
 **Key Citations:**
-- Worldcoin (2024) - World ID technical documentation  [SECONDARY]
+- Biometric Identity Platforms (2024) - Technical documentation  [SECONDARY]
 - W3C (2023) - Decentralized Identity standards  [PRIMARY]
 - Buterin (2022) - Soulbound Tokens proposal  [SECONDARY]
 - Ethereum Foundation (2024) - ZK-SNARKs technical documentation #zk-proofs [SECONDARY]

@@ -25,7 +25,7 @@ Key parallels to contemporary PMC operations:
 - **Resource monopoly**: Controlled spice and textile trade routes
 - **State charter**: Operated under British legal authority but with autonomous power
 
-The EIC demonstrates how "commercial" entities can exercise sovereign power when granted state authority. Modern PMCs like Vectus Global represent the EIC model updated for the security contracting industry.
+The EIC demonstrates how "commercial" entities can exercise sovereign power when granted state authority. Modern PMCs represent the EIC model updated for the security contracting industry.
 
 ## Penal Transportation: Australia's Founding Labor System `[CONTEXT]` #historical-precedents
 

@@ -76,7 +76,7 @@ This analysis suggests that the convergence of AI mineral needs, authoritarian c
 *Word count: 852*
 
 **Key Citations:**
-- World Liberty Financial (2025) - DeFi framework analysis  [PRIMARY]
+- Politically-Connected DeFi Protocols (2025) - DeFi framework analysis  [PRIMARY]
 - U.S. Department of State (2025) - FTO operational implications  [PRIMARY]
 - Fitch Ratings (2025) - Mineral supply chain forecasts  [PRIMARY]
 - Russian FSB (2024) - Arctic penal operations  [PRIMARY]

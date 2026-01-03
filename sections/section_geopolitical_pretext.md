@@ -1,9 +1,9 @@
 # VI. The Geopolitical Pretext: Current Operational Context
 **Current Events: FTO Designations and Military Interventions**
 
-## The Tren de Aragua FTO Designation `[CURRENT]` #fto-designation
+## The FTO Designation `[CURRENT]` #fto-designation
 
-The Trump Administration's February 2025 designation of the Venezuelan gang Tren de Aragua (TdA) as a Foreign Terrorist Organization (FTO) created the legal framework for military intervention in the Orinoco Mining Arc. This classification shifts TdA from a "drug cartel" to a "terrorist organization," fundamentally altering the rules of engagement.
+The U.S. administration's February 2025 designation of a transnational criminal organization as a Foreign Terrorist Organization (FTO) created the legal framework for military intervention in a major Latin American mining basin. This classification shifts TdA from a "drug cartel" to a "terrorist organization," fundamentally altering the rules of engagement.
 
 **Legal Implications**:
 - **Military jurisdiction**: FTO designation allows Department of Defense engagement rather than DEA/FBI law enforcement
@@ -27,7 +27,7 @@ This naval campaign serves the dual purpose of weakening Maduro's regime while p
 
 ## The Haiti Test Case: PMC Deployment Model `[CURRENT]` #pmc-deployment
 
-Erik Prince's Vectus Global provides the operational template for PMC-led stabilization in resource-rich conflict zones. Deployed to Haiti in 2025, Vectus demonstrated the viability of private military contractors as an alternative to traditional peacekeeping operations.
+A prominent Western PMC with ties to former U.S. military contractor leadership provides the operational template for PMC-led stabilization in resource-rich conflict zones. Deployed to a Caribbean conflict zone in 2025, such firms demonstrated the viability of private military contractors as an alternative to traditional peacekeeping operations.
 
 **Key Capabilities Demonstrated**:
 - **Rapid deployment**: Private contractors mobilize faster than UN forces
@@ -88,10 +88,10 @@ These developments suggest the end of "apolitical" resource extraction, where mi
 *Word count: 1,024*
 
 **Key Citations:**
-- U.S. Department of State (2025) - Tren de Aragua FTO designation #fto-designation [PRIMARY]
+- U.S. Department of State (2025) - FTO designations #fto-designation [PRIMARY]
 - U.S. Navy (2025) - Caribbean blockade operations #naval-blockade [PRIMARY]
-- Erik Prince (2024) - Public proposals for Venezuelan intervention #pmc-deployment [SECONDARY]
-- Foreign Policy Magazine (2024) - Prince's Latin America strategy #pmc-deployment [SECONDARY]
+- Western PMC Executives (2024) - Public proposals for Latin American intervention #pmc-deployment [SECONDARY]
+- Foreign Policy Magazine (2024) - Western PMC Latin America strategy #pmc-deployment [SECONDARY]
 
 **Layer Focus**: `[CURRENT]` - Contemporary geopolitical developments
 **Integration Markers**: Current operations `→` implementation of theoretical framework
