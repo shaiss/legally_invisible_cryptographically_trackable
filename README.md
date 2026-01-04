@@ -1,3 +1,27 @@
+[![License](https://img.shields.io/badge/License-CC--BY--NC--SA--4.0-lightgrey.svg)](LICENSE)
+[![Version](https://img.shields.io/badge/version-1.4-blue.svg)]()
+[![Status](https://img.shields.io/badge/status-active-success.svg)]()
+[![Last Commit](https://img.shields.io/github/last-commit/shaiss/legally_invisible_cryptographically_trackable)]()
+[![Made with AI](https://img.shields.io/badge/made%20with-Gemini%20%2B%20Grok%20%2B%20Opus-blueviolet)]()
+
+---
+
+## 📋 Executive Overview
+
+> **"Legally invisible, but cryptographically trackable"** - How populations erased from legal systems become simultaneously invisible to human rights frameworks yet perfectly visible to algorithmic control.
+
+This strategic white paper examines the convergence of three critical forces reshaping global resource extraction for the AI age.
+
+### Three-Layer Framework
+
+🏔️ **Physical Layer** - Resource control in Venezuela's Orinoco Arc, Arctic regions, and Greenland  
+💰 **Financial Layer** - DeFi protocols, sovereign stablecoins, and sanction-resistant rails  
+🔐 **Digital Layer** - Biometric identity systems, smart contracts, and programmable labor
+
+**📊 Stats:** ~12,500 words | January 2026 | Version 1.4
+
+---
+
 # Legally Invisible, But Cryptographically Trackable: The Neo-Mercantilist Rim and Modern Penal Imperialism
 
 **Strategic White Paper**
